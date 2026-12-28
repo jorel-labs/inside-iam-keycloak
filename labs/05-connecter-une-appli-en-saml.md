@@ -33,7 +33,7 @@ L’appli du labo ne signe pas ses demandes. En entreprise, demande à l’édit
 
 1. Onglet **Client scopes**, ouvre la ligne qui finit par `-dedicated`.
 2. **Configure a new mapper**, **User Property**. Name : `email`. Dans la case **Type a key** de **Property** : `email`. SAML Attribute Name : `email`. **Save**.
-3. Reviens à la liste, **Add mapper**, **By configuration**, **User Property**. Name : `prenom`. Property : `firstName`. SAML Attribute Name : `prenom`. **Save**.
+3. Keycloak te ramène à la liste des mappers. **Add mapper**, **By configuration**, **User Property**. Name : `prenom`. Property : `firstName`. SAML Attribute Name : `prenom`. **Save**.
 4. Encore **Add mapper**, **By configuration**, **Group list**. Name : `groupes`. Group attribute name : `groupes`. **Full group path** : **Off**. **Save**.
 
 **Tu dois obtenir :** Trois mappers sont listés.

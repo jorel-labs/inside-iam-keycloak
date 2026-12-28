@@ -17,7 +17,7 @@ Durée : 25 min. Avant : Lab 4
 
 ## 2. Ouvrir une session de test
 
-1. En fenêtre privée, **Banc d’essai**, connecte Awa au client `appli-frais`.
+1. En fenêtre privée, **Banc d’essai**, connecte Awa au client `appli-frais`. Recopie son secret comme au lab 4 : **Clients**, `appli-frais`, **Credentials**.
 2. Clique sur **Renouveler le jeton**.
 
 **Tu dois obtenir :** « Nouveau jeton obtenu : la session Keycloak est encore ouverte. »

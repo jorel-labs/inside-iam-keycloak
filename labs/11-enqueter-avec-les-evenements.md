@@ -56,13 +56,13 @@ La liste **Users** est vide ? Un annuaire est relié : cherche `karim`. Cause : 
    ./labo panne 6
    ```
 2. Même méthode.
-3. Pour réparer, remets le mot de passe `karim-labo`, avec **Temporary** sur **Off** : le labo en a besoin.
+3. Pour réparer, onglet **Credentials**, **Reset password** : donne-lui `Karim-Revient-2027`, avec **Temporary** sur **Off**. Lance `./labo lab 11` : la vérification remet ensuite `karim-labo`, dont les autres labs ont besoin.
 
 **Tu dois obtenir :** Karim entre dans l’appli.
 
 <details><summary>Bon à savoir, ou si ça bloque</summary>
 
-`invalid_user_credentials` : le mot de passe est faux. Onglet **Credentials**, **Reset password**. Si la politique du lab 7 refuse `karim-labo`, retire-la le temps de la réparation.
+`invalid_user_credentials` : le mot de passe est faux. En vrai, laisse **Temporary** sur **On** : la personne choisit le sien à la première connexion. `karim-labo` est refusé ? C’est la politique du lab 7 qui fait son travail.
 
 </details>
 

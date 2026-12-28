@@ -10,7 +10,7 @@ Durée : 25 min
 
 ## 1. Déclarer l’attribut matricule
 
-1. **Realm settings**, onglet **User profile**, puis **Create attribute**.
+1. **Realm settings**, onglet **User profile** (sur un petit écran, il se cache derrière la flèche à droite des onglets), puis **Create attribute**.
 2. Dans **Attribute [Name]**, écris `matricule`.
 3. Partie **Permission** : dans **Who can edit?**, laisse seulement **Admin**. Dans **Who can view?**, coche **User** et **Admin**.
 4. Clique sur **Create**.

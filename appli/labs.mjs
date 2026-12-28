@@ -33,7 +33,7 @@ export const verifs = {
   async 1(o) {
     const u = await util(o, 'lina'), attr = (await o.admin('/users/profile')).attributes.find((a) => a.name === 'matricule'), cr = u ? await o.admin(`/users/${u.id}/credentials`) : [];
     return [
-      ['Lina existe et son compte est actif', !!u?.enabled, 'Users, Create user, identifiant lina en minuscules'],
+      ['Lina existe et son compte est actif', !!u?.enabled, 'Users, Add user, identifiant lina en minuscules'],
       ['Son e-mail est lina@entreprise.example', u?.email === 'lina@entreprise.example'],
       ['L’attribut matricule est déclaré dans le profil', !!attr, 'Realm settings, User profile, Create attribute'],
       ['Seul un administrateur peut modifier le matricule', !!attr && oui(attr.permissions?.edit || [], ['admin']), 'dans l’attribut, partie Permission'],
@@ -134,10 +134,13 @@ export const verifs = {
   },
   async 11(o) {
     const r = await o.admin(''), k = await util(o, 'karim'), c = await client(o, 'appli-achats'), b = k ? await o.admin(`/attack-detection/brute-force/users/${k.id}`) : {};
+    let entre = (await o.sso('karim', 'karim-labo')).ok;
+    // Troisième appel : la réparation demandée est un mot de passe conforme à la politique du lab 7. On remet ensuite celui du labo.
+    if (!entre && k?.enabled && !b.disabled) { entre = (await o.sso('karim', 'Karim-Revient-2027')).ok; await o.admin(`/attack-detection/brute-force/users/${k.id}`, 'DELETE'); if (entre) { await motDePasse(o, k, r, 'karim-labo'); console.log('  Karim entre avec Karim-Revient-2027. Son mot de passe redevient karim-labo pour les autres labs.'); } }
     return [
       ['Les événements de connexion sont enregistrés', r.eventsEnabled === true, 'Realm settings, Events, User events settings'], ['Les événements d’administration aussi', r.adminEventsEnabled === true],
       ['Le compte de Karim est actif', !!k?.enabled], ['Karim n’est pas bloqué', !b.disabled], ['L’appli Achats est active', c.enabled],
-      ['Karim entre dans l’appli avec karim-labo', (await o.sso('karim', 'karim-labo')).ok, 'relis les événements de Karim : le code d’erreur dit où chercher'],
+      ['Karim entre dans l’appli', entre, 'relis les événements de Karim : le code d’erreur dit où chercher'],
     ];
   },
   async 12(o) {
@@ -158,14 +161,17 @@ async function essaiCompte(o, nom, mdp) {
   return !!r && /Appli Achats<\/a>/.test(r.html);
 }
 
+// Pose un mot de passe du labo, trop court pour la politique du lab 7 : elle est mise de côté un instant, puis remise.
+async function motDePasse(o, k, r, value) {
+  await o.admin('', 'PUT', { ...r, passwordPolicy: '' });
+  try { await o.admin(`/users/${k.id}/reset-password`, 'PUT', { type: 'password', value, temporary: false }); } finally { await o.admin('', 'PUT', r); }
+}
 export async function panneLab(o, n) {
   const k = await util(o, 'karim'), r = await o.admin('');
   // remet Karim en état avant de poser la panne
   await o.admin(`/attack-detection/brute-force/users/${k.id}`, 'DELETE');
   await o.admin(`/users/${k.id}`, 'PUT', { ...k, enabled: n !== '4' });
-  const mdp = (value) => o.admin(`/users/${k.id}/reset-password`, 'PUT', { type: 'password', value, temporary: false });
-  await o.admin('', 'PUT', { ...r, passwordPolicy: '' }); // le mot de passe du labo est court : la politique du lab 7 est mise de côté un instant
-  await mdp(n === '6' ? 'un-mot-de-passe-perdu' : 'karim-labo');
+  await motDePasse(o, k, r, n === '6' ? 'un-mot-de-passe-perdu' : 'karim-labo');
   await o.admin('', 'PUT', { ...r, bruteForceProtected: true, failureFactor: Math.min(r.failureFactor || 30, 5), waitIncrementSeconds: 900, maxFailureWaitSeconds: 3600 });
   if (n === '5') for (let i = 0; i < 6; i++) await o.sso('karim', `faux-${i}`);
   console.log(`Panne ${n} en place. Ticket de Karim : « Impossible d’entrer dans l’appli Achats. C’est urgent. »\nTeste avec karim / karim-labo, puis lis les événements dans Keycloak. Vérifie avec : ./labo lab 11`);

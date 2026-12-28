@@ -39,7 +39,7 @@ Ce rôle permet d’ouvrir la recherche. Il ne montre aucun compte à lui seul.
 
 1. **Permissions**, onglet **Permissions**, **Create permission**, type **Groups**.
 2. Name : `support-sur-compta`.
-3. Authorization scopes : `manage-members` et `view-members`.
+3. Authorization scopes : choisis `manage-members`. La liste se referme : rouvre-la et ajoute `view-members`.
 4. Enforce access to : **Specific Groups**, **Add groups**, coche `compta`, **Add**.
 5. **Assign existing policies**, coche `karim-support`, **Assign**, puis **Save**.
 

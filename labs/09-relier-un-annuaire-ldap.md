@@ -60,7 +60,7 @@ Son prénom affiche « Salma Exemple » : le mapper **first name** lit l’attri
 3. LDAP Groups DN : `ou=groupes,dc=entreprise,dc=example`. Mode : **READ_ONLY**. **Save**.
 4. Ouvre le mapper, menu **Action**, **Sync LDAP groups to Keycloak**.
 
-**Tu dois obtenir :** « 2 imported groups ». Salma est dans **paie**.
+**Tu dois obtenir :** Un message annonce des **imported groups**. Salma est dans **paie**.
 
 ## Vérifie ton travail
 

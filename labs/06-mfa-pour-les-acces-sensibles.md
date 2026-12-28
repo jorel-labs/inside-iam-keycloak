@@ -72,7 +72,7 @@ Garde ta session d’administration ouverte pendant le test. En cas de problème
 
 ## Avant de continuer
 
-**Authentication**, ouvre **browser**, **Action**, **Bind flow**, **Save**. Les autres labs utilisent la connexion simple.
+Les autres labs utilisent la connexion simple. Remets-la en deux temps : 1. **Authentication**, ouvre **browser**, **Action**, **Bind flow**, **Save**. 2. **Users**, `awa`, **Credentials** : sur la ligne **Otp**, menu à trois points, **Delete**. Sans ce second point, Keycloak continue de demander un code à Awa, et les vérifications des labs 4 et 5 échouent.
 
 ## La même chose dans Okta
 
