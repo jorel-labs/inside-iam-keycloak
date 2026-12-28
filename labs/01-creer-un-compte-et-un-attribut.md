@@ -4,7 +4,7 @@
 
 Lina arrive lundi. Tu crées son compte, tu ajoutes son matricule et elle choisit son mot de passe.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-1/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-1/)
 
 Durée : 25 min
 

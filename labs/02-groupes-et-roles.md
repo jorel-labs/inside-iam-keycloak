@@ -4,7 +4,7 @@
 
 Lina rejoint le support. Tu lui donnes l’accès aux tickets par son groupe, jamais en direct.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-2/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-2/)
 
 Durée : 20 min. Avant : Lab 1
 

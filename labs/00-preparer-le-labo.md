@@ -2,7 +2,7 @@
 
 Démarrer Keycloak et l’appli, puis trouver ses repères dans la console.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-0/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-0/)
 
 Durée : 10 min
 

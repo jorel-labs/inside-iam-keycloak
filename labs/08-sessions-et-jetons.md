@@ -4,7 +4,7 @@
 
 Un compte est suspect. Tu coupes ses sessions et tu mesures ce qui reste ouvert.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-8/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-8/)
 
 Durée : 25 min. Avant : Lab 4
 

@@ -4,7 +4,7 @@
 
 L’équipe Finance a une appli de notes de frais. Tu la relies à Keycloak et tu lis le jeton qu’elle reçoit.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-4/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-4/)
 
 Durée : 35 min
 

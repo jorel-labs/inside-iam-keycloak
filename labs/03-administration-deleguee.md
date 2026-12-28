@@ -4,7 +4,7 @@
 
 Karim aide la compta. Il doit gérer les comptes de ce groupe, et rien d’autre.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-3/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-3/)
 
 Durée : 35 min
 

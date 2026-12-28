@@ -4,7 +4,7 @@
 
 Une ancienne appli ne parle que SAML. Tu la relies et tu choisis les attributs envoyés.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-5/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-5/)
 
 Durée : 35 min
 

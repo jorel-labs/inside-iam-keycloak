@@ -4,7 +4,7 @@
 
 Une nouvelle équipe démarre. Voici la demande telle que tu la recevrais. À toi de jouer, sans étapes.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-12/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-12/)
 
 Durée : 60 min
 

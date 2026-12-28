@@ -4,7 +4,7 @@
 
 Karim appelle trois fois avec le même message. Trois causes différentes : les événements te donnent la bonne.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-11/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-11/)
 
 Durée : 35 min
 

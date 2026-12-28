@@ -2,8 +2,6 @@
 
 12 labs guidés pour apprendre l’IAM avec des outils libres. Chaque étape dit où cliquer, ce que tu dois voir et quoi faire si ça bloque.
 
-Version à cocher, avec chronomètre : https://jorel-labs.github.io/inside-iam/labs/
-
 ## Les bases
 
 - [Lab 0 : Préparer le labo](00-preparer-le-labo.md), 10 min

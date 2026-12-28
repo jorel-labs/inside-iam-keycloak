@@ -4,7 +4,7 @@
 
 Awa valide des paiements : elle doit donner un code en plus de son mot de passe. Karim continue comme avant.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-6/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-6/)
 
 Durée : 40 min
 

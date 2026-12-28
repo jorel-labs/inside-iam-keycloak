@@ -4,7 +4,7 @@
 
 L’entreprise a déjà un annuaire. Tu le relies en lecture seule, comme on le ferait avec Active Directory.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-9/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-9/)
 
 Durée : 40 min
 

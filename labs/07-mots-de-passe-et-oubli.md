@@ -4,7 +4,7 @@
 
 Trop d’appels au support pour des mots de passe oubliés. Tu ouvres la réinitialisation par e-mail, avec des garde-fous.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-7/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-7/)
 
 Durée : 35 min. Avant : Lab 1 (le compte de Lina)
 

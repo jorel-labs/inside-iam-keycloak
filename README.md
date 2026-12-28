@@ -6,7 +6,9 @@
 
 [![Ouvrir dans GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/jorel-labs/inside-iam-keycloak)
 
-**[Suivre les labs sur le site](https://jorel-labs.github.io/inside-iam/labs/)**, avec les cases à cocher, le chronomètre et l’attestation.
+**[Suivre les labs sur le site](https://jorel-labs.github.io/inside-iam-keycloak/)**, avec les cases à cocher et le chronomètre.
+
+Quatre exercices de plus t’attendent dans [exercices](exercices/), avec leurs [corrigés](corriges/).
 
 ## Démarrer
 

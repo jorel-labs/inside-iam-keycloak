@@ -4,7 +4,7 @@
 
 Awa se connecte sans mot de passe, avec l’empreinte ou le code de son appareil.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/labs/lab-10/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-keycloak/lab-10/)
 
 Durée : 20 min
 
