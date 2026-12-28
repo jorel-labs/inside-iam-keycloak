@@ -1,0 +1,5 @@
+matricule;prenom;nom;identifiant;service;contrat;date_fin
+1001;Awa;Exemple;awa;Compta;CDI;
+1002;Karim;Exemple;karim;Informatique;CDI;
+1003;Lina;Exemple;lina;Achats;CDI;
+1004;Omar;Exemple;omar;Compta;Prestataire;2099-12-31

@@ -1,0 +1,4 @@
+{
+  "groupes_par_service": { "Compta": ["compta"], "Achats": ["achats"], "Informatique": ["informatique"] },
+  "part_maximale_de_departs": 0.34
+}
